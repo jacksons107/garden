@@ -8,23 +8,5 @@
 </head>
 <body>
 ~(->html doc #:splice? #t)
-<script>
-(function () {
-  if (location.hostname !== "localhost" || location.port !== "8080") return;
-  var lastHTML = null;
-  setInterval(function () {
-    fetch(location.pathname, { cache: "no-store" })
-      .then(function (r) { return r.text(); })
-      .then(function (html) {
-        if (lastHTML === null) {
-          lastHTML = html;
-        } else if (html !== lastHTML) {
-          location.reload();
-        }
-      })
-      .catch(function () {});
-  }, 1000);
-})();
-</script>
 </body>
 </html>
