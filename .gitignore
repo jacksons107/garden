@@ -1,0 +1,4 @@
+dist/
+compiled/
+src/compiled/
+src/index.html
