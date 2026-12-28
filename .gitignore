@@ -1,5 +1,6 @@
 dist/
 compiled/
 src/compiled/
-src/index.html
+src/*.html
+!src/template.html
 .wrangler/
