@@ -3,9 +3,12 @@
 (provide root)
 
 ;; Split blank-line-separated runs of text into separate <p> tags.
+;; A single newline is left as plain whitespace (so manual line-wrapping
+;; while editing has no effect on output); use ~br{} for a real line break.
 (define (root . elements)
   (decode (txexpr 'root empty elements)
-          #:txexpr-elements-proc decode-paragraphs))
+          #:txexpr-elements-proc
+          (λ (es) (decode-paragraphs es #:linebreak-proc (λ (xs) xs)))))
 
 (module setup racket/base
   (require racket/path)
