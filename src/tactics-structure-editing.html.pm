@@ -16,6 +16,8 @@ for tactics. Rather, maybe the issue is that the function implementation needs t
 function type. If it's not, then I don't think tactics alone could complete the function implementation.
 It seems like dependent types allow more of the implementation to be dervied, but I'm not sure if you could ever
 completely capture domain-specific business logic in the type alone.
+Could you provide specific tactis such that bigger problems must be broken up in a modular way?
+Could tactics be a way of enforcing good design?
 
 
 Are there also connections to macros with these two concepts (tactics and structure editing)?

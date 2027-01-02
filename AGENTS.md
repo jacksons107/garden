@@ -37,6 +37,11 @@ visible line break inside a paragraph.
 The command character is `~` (not Pollen's default lozenge) — see
 `command-char` in `pollen.rkt`.
 
+`index.html.pm` lists every other page automatically via `(page-list)`
+(defined in `pollen.rkt`) — it scans `src/` for `*.html.pm` files, titles
+each from its `~h1{}`, and links to them newest-first. A new post just
+needs its file created; the homepage doesn't need editing.
+
 ## Previewing
 
 ```
